@@ -4,7 +4,7 @@ Scripture on your lock screen. A fresh NKJV verse, a matching quote from a man o
 
 Built by James Tjiunardi, first for his own phone, and shared freely with friends.
 
-**Latest version:** 4.23 · **Platform:** Android 8.0 and above · **Size:** about 15 MB · **Price:** free, no ads, no account
+**Latest version:** 4.25 · **Platform:** Android 8.0 and above · **Size:** about 15 MB · **Price:** free, no ads, no account
 
 ## Download
 
@@ -41,7 +41,7 @@ Updating later works the same way: download the newer APK and install it over th
 SHA-256 of the current APK file:
 
 ```
-08084a85a71d20e5f9d73b85f4cc62276bd579b66e8d69ce128603a34fd0a321  verse-lock.apk
+49f8ad5cfcc311b7f244244696f1f171c0915d4a73a8e642c382f0dab602a16c  verse-lock.apk
 ```
 
 Signing certificate SHA-256 (the same for every official release):
@@ -59,6 +59,12 @@ If a copy of Verse Lock ever shows a different certificate fingerprint, it did n
 * The app works offline. Nothing about you leaves your device; the only network use is an anonymous check for a newer version, at most once a day
 
 ## What is new
+
+**v4.24 (23 Oct 2026)**
+* Day and Night affirmations for every verse, in all four languages: Day words from 5 in the morning, Night words from 6 in the evening, on the lock screen, widgets, notification and Today card.
+* The quote under each verse now matches that exact verse, and the quote collection has grown with more voices of faith.
+* Indonesian Terjemahan Baru is complete: every verse and every reference, no gaps.
+* The full widget is a little taller by default, so longer verses and quotes sit comfortably.
 
 **v4.23 (17 Oct 2026)**
 * The Share Verse Lock message rewritten in a user's voice, anyone can send it as their own: paragraphs, pain points answered by the app, and a clear invitation to download. In all four languages.

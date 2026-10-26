@@ -1,13 +1,15 @@
-Verse Lock v4.23
+Verse Lock v4.25
 
-One change, in the sharing.
+Every prayer rewritten, and the verse list refreshed.
 
-What is new since 4.21:
-* The Share Verse Lock message is new. It now speaks in the voice of someone who uses the app, so anyone can pass it on as their own words: the phone feeding us news and noise before the Word, a gentle verse on the lock screen, and inside the app a matching quote, an affirmation by name, and a prayer for the moments when your own words will not come. Set in short paragraphs with a download invitation and both links, in all four languages.
-* Everything from v4.21 carries over: Short prayers as the standard (Full under Prayer length in Personal), the paragraphed prayer text, and the new defaults for fresh installs.
+What is new since 4.24:
+* Take Heart prayers are rewritten from the ground up: one prayer per verse, five sentences, written to speak plainly to God and to carry the verse's own words and image, in all four languages: English, Indonesian, Simplified Chinese and Traditional Chinese. The old long and short versions are gone; there is one prayer per verse now.
+* The verse list itself is refreshed: verses that were duplicated, cut off mid-thought, or too dependent on background story are replaced with verses grounded in God's promises and who He is, and every new or changed verse text was checked against published NKJV wording. One verse is retired and left as a gap, so no verse ever shifts into another verse's place.
+* Verses with new text carry new morning and evening affirmations and new matched quotes, with translations to match.
+* A daily verse now draws only from verses suited to meditation through the day, so the verse of the day is always one you can carry with you.
 * Same signing key as always, so this installs over your current version with your favorites and settings kept.
 
 SHA-256 of verse-lock.apk:
-08084a85a71d20e5f9d73b85f4cc62276bd579b66e8d69ce128603a34fd0a321
+49f8ad5cfcc311b7f244244696f1f171c0915d4a73a8e642c382f0dab602a16c
 
 Install: download verse-lock.apk, tap it, allow your browser to install apps if asked, then Install. Android 8.0 and above.
