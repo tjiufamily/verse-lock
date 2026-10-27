@@ -4,7 +4,7 @@ Scripture on your lock screen. A fresh NKJV verse, a matching quote from a man o
 
 Built by James Tjiunardi, first for his own phone, and shared freely with friends.
 
-**Latest version:** 4.25 · **Platform:** Android 8.0 and above · **Size:** about 15 MB · **Price:** free, no ads, no account
+**Latest version:** 4.26 · **Platform:** Android 8.0 and above · **Size:** about 15 MB · **Price:** free, no ads, no account
 
 ## Download
 
@@ -41,7 +41,7 @@ Updating later works the same way: download the newer APK and install it over th
 SHA-256 of the current APK file:
 
 ```
-49f8ad5cfcc311b7f244244696f1f171c0915d4a73a8e642c382f0dab602a16c  verse-lock.apk
+6c3494b1fd9f15d12b2e62477582387e9ff95b539428b5529389135a1ccb71ab  verse-lock.apk
 ```
 
 Signing certificate SHA-256 (the same for every official release):

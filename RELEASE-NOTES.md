@@ -1,15 +1,16 @@
-Verse Lock v4.25
+Verse Lock v4.26
 
-Every prayer rewritten, and the verse list refreshed.
+Every affirmation reviewed, and the ones that did not sound right rewritten.
 
-What is new since 4.24:
-* Take Heart prayers are rewritten from the ground up: one prayer per verse, five sentences, written to speak plainly to God and to carry the verse's own words and image, in all four languages: English, Indonesian, Simplified Chinese and Traditional Chinese. The old long and short versions are gone; there is one prayer per verse now.
-* The verse list itself is refreshed: verses that were duplicated, cut off mid-thought, or too dependent on background story are replaced with verses grounded in God's promises and who He is, and every new or changed verse text was checked against published NKJV wording. One verse is retired and left as a gap, so no verse ever shifts into another verse's place.
-* Verses with new text carry new morning and evening affirmations and new matched quotes, with translations to match.
-* A daily verse now draws only from verses suited to meditation through the day, so the verse of the day is always one you can carry with you.
+What is new since 4.25:
+* Every morning and evening affirmation was reviewed across all four languages: 10,032 texts, 6,381 fixed, 3,651 kept exactly as they were.
+* Verse references no longer appear inside affirmations; the reference already shows above each affirmation.
+* Affirmations that presumed something about the reader were repaired, so nothing assumes you already have what the verse promises.
+* Affirmations are now kept proportionate to their verse, so they no longer dwarf the verse they accompany (English at most 52 words and at most 3 times its verse).
+* Verse texts, quotes, and prayers are unchanged in this release.
 * Same signing key as always, so this installs over your current version with your favorites and settings kept.
 
 SHA-256 of verse-lock.apk:
-49f8ad5cfcc311b7f244244696f1f171c0915d4a73a8e642c382f0dab602a16c
+6c3494b1fd9f15d12b2e62477582387e9ff95b539428b5529389135a1ccb71ab
 
 Install: download verse-lock.apk, tap it, allow your browser to install apps if asked, then Install. Android 8.0 and above.
