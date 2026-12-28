@@ -9,6 +9,6 @@ What is new since 4.29:
 * Same signing key as always, settings and favorites kept.
 
 SHA-256 of verse-lock.apk:
-ccb00f887ceb6dbb62c4634b847a8b1d1010a70a436b0713ab4f0e567d97b596
+a08297ab3c72b0a9ed3533e6bc49546302e6e38e5de776731a41b0805e82a877
 
 Install: download verse-lock.apk, tap it, allow your browser to install apps if asked, then Install. Android 8.0 and above.

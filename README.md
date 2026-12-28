@@ -41,7 +41,7 @@ Updating later works the same way: download the newer APK and install it over th
 SHA-256 of the current APK file:
 
 ```
-ccb00f887ceb6dbb62c4634b847a8b1d1010a70a436b0713ab4f0e567d97b596  verse-lock.apk
+a08297ab3c72b0a9ed3533e6bc49546302e6e38e5de776731a41b0805e82a877  verse-lock.apk
 ```
 
 Signing certificate SHA-256 (the same for every official release):
