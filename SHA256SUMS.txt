@@ -1,1 +1,1 @@
-e625cd1a3cfbbc8b4ce35474fdf048ff39502bd334498c71c4c86f3e6d13c57c  verse-lock.apk
+ccb00f887ceb6dbb62c4634b847a8b1d1010a70a436b0713ab4f0e567d97b596  verse-lock.apk
