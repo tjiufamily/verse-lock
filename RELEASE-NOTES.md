@@ -1,13 +1,11 @@
-Verse Lock v4.31
+Verse Lock v4.32
 
-Send With Their Name correction.
+Send With Their Name correction, properly applied.
 
-What is new since 4.30:
-* Fixed double-name sharing. The sender name already woven into the affirmation is removed before the recipient name is added, so a card for Jethro no longer reads Jethro, james.
-* Personal note now appears as its own quoted line after the affirmation, with first letter capitalised.
-* Same signing key as always, settings and favorites kept.
+What is new since 4.31:
+* Sender name already woven into affirmation is removed before recipient name is added. Verified in source before build after v4.31 edit did not apply.
+* Personal note remains its own quoted line.
+* Same signing key, settings and favorites kept.
 
 SHA-256 of verse-lock.apk:
-3ab51193792ba0a9a1d3c214b31b901408fabddfcb8d4ff1de739cd84c929e6e
-
-Install: download verse-lock.apk, tap it, allow your browser to install apps if asked, then Install. Android 8.0 and above.
+48ce2aeab4abe6c8c69d111717d22b93b26ddaf5fb5c86a99b8f6d80dd07ee27

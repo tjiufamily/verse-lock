@@ -4,7 +4,7 @@ Scripture on your lock screen. A fresh NKJV verse, a matching quote from a man o
 
 Built by James Tjiunardi, first for his own phone, and shared freely with friends.
 
-**Latest version:** 4.31 · **Platform:** Android 8.0 and above · **Size:** about 14 MB · **Price:** free, no ads, no account
+**Latest version:** 4.32 · **Platform:** Android 8.0 and above · **Size:** about 14 MB · **Price:** free, no ads, no account
 
 ## Download
 
@@ -41,7 +41,7 @@ Updating later works the same way: download the newer APK and install it over th
 SHA-256 of the current APK file:
 
 ```
-3ab51193792ba0a9a1d3c214b31b901408fabddfcb8d4ff1de739cd84c929e6e  verse-lock.apk
+48ce2aeab4abe6c8c69d111717d22b93b26ddaf5fb5c86a99b8f6d80dd07ee27  verse-lock.apk
 ```
 
 Signing certificate SHA-256 (the same for every official release):
@@ -59,6 +59,9 @@ If a copy of Verse Lock ever shows a different certificate fingerprint, it did n
 * The app works offline. Nothing about you leaves your device; the only network use is an anonymous check for a newer version, at most once a day
 
 ## What is new
+
+**v4.32 (29 Dec 2026)**
+* Send With Their Name sender-name removal actually applied and verified in source before build.
 
 **v4.31 (28 Dec 2026)**
 * Send With Their Name correction: sender name is removed before recipient name is woven in, and personal note appears as its own quoted line.
