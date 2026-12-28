@@ -4,7 +4,7 @@ Scripture on your lock screen. A fresh NKJV verse, a matching quote from a man o
 
 Built by James Tjiunardi, first for his own phone, and shared freely with friends.
 
-**Latest version:** 4.28 · **Platform:** Android 8.0 and above · **Size:** about 14 MB · **Price:** free, no ads, no account
+**Latest version:** 4.29 · **Platform:** Android 8.0 and above · **Size:** about 14 MB · **Price:** free, no ads, no account
 
 ## Download
 
@@ -41,7 +41,7 @@ Updating later works the same way: download the newer APK and install it over th
 SHA-256 of the current APK file:
 
 ```
-6c3494b1fd9f15d12b2e62477582387e9ff95b539428b5529389135a1ccb71ab  verse-lock.apk
+e625cd1a3cfbbc8b4ce35474fdf048ff39502bd334498c71c4c86f3e6d13c57c  verse-lock.apk
 ```
 
 Signing certificate SHA-256 (the same for every official release):
@@ -59,6 +59,9 @@ If a copy of Verse Lock ever shows a different certificate fingerprint, it did n
 * The app works offline. Nothing about you leaves your device; the only network use is an anonymous check for a newer version, at most once a day
 
 ## What is new
+
+**v4.29 (28 Dec 2026)**
+* Lock screen rotation reliability fix: Doze-resistant one-shot alarm chain aligned to the next rotation slot, re-armed when the app opens, after reboot, and after app update.
 
 **v4.24 (23 Oct 2026)**
 * Day and Night affirmations for every verse, in all four languages: Day words from 5 in the morning, Night words from 6 in the evening, on the lock screen, widgets, notification and Today card.

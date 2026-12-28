@@ -1,16 +1,15 @@
-Verse Lock v4.28
+Verse Lock v4.29
 
-Four Take Heart prayers rewritten so the whole prayer speaks to the Father throughout.
+Lock screen rotation reliability fix.
 
-What is new since 4.27:
-* Four prayers that switched addressee mid-prayer, speaking to the Father, then to the enemy or to death, then back to the Father, now stay addressed to the Father all the way through. The verse's action is kept as a request to God, not a speech to the enemy.
-* The four verses: Hebrews 2:14-15, Deuteronomy 28:7, Matthew 12:29, and Isaiah 59:19, in all four languages.
-* The Matthew 12:29 prayer also drops its abstract lines, including a closing line that thanked God for "order that comes before plunder" instead of for the house set free.
-* The outgoing wordings are saved in the archive, so any of them can be compared or revived later.
-* Verse texts, affirmations, quotes, and all other prayers are unchanged in this release.
+What is new since 4.28:
+* Replaced the inexact repeating rotation alarm, which Samsung battery saving can defer or drop, with a Doze-resistant one-shot alarm chain aligned to the next rotation slot.
+* Opening Verse Lock now re-arms the rotation alarm if it was lost. Previously the repair step re-armed the notification and Day/Night alarms but omitted verse rotation.
+* Rotation is also re-armed after reboot and after the app itself is updated.
+* Pin, My own verse, mood, category, random order, lock screen switch, widgets and notification behaviour are unchanged.
 * Same signing key as always, so this installs over your current version with your favorites and settings kept.
 
 SHA-256 of verse-lock.apk:
-fef563829bc1a86422b547f4ddc43d32a4d3ca9dcada3ad0e8ec7cd607bd37fc
+e625cd1a3cfbbc8b4ce35474fdf048ff39502bd334498c71c4c86f3e6d13c57c
 
 Install: download verse-lock.apk, tap it, allow your browser to install apps if asked, then Install. Android 8.0 and above.
