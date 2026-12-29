@@ -4,7 +4,7 @@ Scripture on your lock screen. A fresh NKJV verse, a matching quote from a man o
 
 Built by James Tjiunardi, first for his own phone, and shared freely with friends.
 
-**Latest version:** 4.32 · **Platform:** Android 8.0 and above · **Size:** about 14 MB · **Price:** free, no ads, no account
+**Latest version:** 4.33 · **Platform:** Android 8.0 and above · **Size:** about 14 MB · **Price:** free, no ads, no account
 
 ## Download
 
@@ -41,7 +41,7 @@ Updating later works the same way: download the newer APK and install it over th
 SHA-256 of the current APK file:
 
 ```
-48ce2aeab4abe6c8c69d111717d22b93b26ddaf5fb5c86a99b8f6d80dd07ee27  verse-lock.apk
+1fd90f3aee3284effe63521a0eb9274560f36e37d5dd66d558541c1540eaea45  verse-lock.apk
 ```
 
 Signing certificate SHA-256 (the same for every official release):
@@ -59,6 +59,9 @@ If a copy of Verse Lock ever shows a different certificate fingerprint, it did n
 * The app works offline. Nothing about you leaves your device; the only network use is an anonymous check for a newer version, at most once a day
 
 ## What is new
+
+**v4.33 (29 Dec 2026)**
+* Rotation catch-up: opening app immediately rotates to current slot if Samsung delayed or dropped alarm, and never repeats same verse on rotation.
 
 **v4.32 (29 Dec 2026)**
 * Send With Their Name sender-name removal actually applied and verified in source before build.
